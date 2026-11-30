@@ -37,6 +37,22 @@ All architectural decisions must be grounded in existing technologies and realis
 
 Ultimately, the Enterprise will serve as an engineering thought experiment for exploring the capabilities and boundaries of modern software architecture in a highly distributed, autonomous, and mission-critical environment.
 
+## Exercise Brief — Limited Scope
+
+The objective of this exercise is to design a simplified version of the computing and control systems of the USS Enterprise NCC-1701-D, using modern software technologies and AWS infrastructure.
+
+The exercise will focus on four core operational subsystems:
+
+- **Sensor Management** — collecting and processing continuous telemetry from distributed sensors.
+- **Energy Management** — monitoring energy production, consumption, and allocation between subsystems.
+- **Environmental Control** — monitoring and maintaining temperature, atmospheric conditions, and life support.
+- **Command and Control** — providing a centralized interface for monitoring, issuing commands, and overriding automated decisions.
+
+The Enterprise will be treated as a distributed, event-driven system capable of autonomous operation, real-time data processing, anomaly detection, and manual intervention.
+
+The primary engineering challenges are inter-service communication, event processing, state management, fault tolerance, scalability, and observability.
+
+All physical systems and sensors will be simulated, allowing the exercise to focus exclusively on software architecture and distributed system design.
 
 ### Credits
 
