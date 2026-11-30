@@ -14,6 +14,8 @@ The primary challenge is addressing the engineering complexity of a mission-crit
 
 The exercise is not intended to reproduce the fictional physics of the starship, but rather to design the software systems required to operate it, assuming that the underlying physical systems exist and provide communication, control, and telemetry interfaces.
 
+<img alt="star-trek-schematics-enterprise-d" src="https://github.com/user-attachments/assets/61aa0105-3cff-43b1-b814-a4df8922f649" />
+
 ## Architecture Deliverables
 
 The exercise will produce the following architectural artifacts:
@@ -34,3 +36,9 @@ The exercise will produce the following architectural artifacts:
 All architectural decisions must be grounded in existing technologies and realistic engineering constraints. Where today's technologies cannot satisfy a requirement, the limitation must be explicitly documented rather than resolved through fictional capabilities.
 
 Ultimately, the Enterprise will serve as an engineering thought experiment for exploring the capabilities and boundaries of modern software architecture in a highly distributed, autonomous, and mission-critical environment.
+
+
+### Credits
+
+[Enterprise image taken from](https://pixeldreams.vn/sandbox/star-trek-schematics/)
+
