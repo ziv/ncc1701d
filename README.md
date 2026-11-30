@@ -1,4 +1,4 @@
-# Project Enterprise — NCC-1701-D
+# Project Enterprise/NCC-1701-D
 
 ## Exercise Brief
 
