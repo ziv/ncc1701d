@@ -1,4 +1,6 @@
-# Exercise Brief
+# Project Enterprise — NCC-1701-D
+
+## Exercise Brief
 
 The objective of this exercise is to design the computing, information, and control systems of the USS Enterprise NCC-1701-D from the Star Trek universe, using technologies, infrastructure, and software tools available today.
 
@@ -11,5 +13,24 @@ These systems must process massive volumes of real-time data and telemetry, make
 The primary challenge is addressing the engineering complexity of a mission-critical and life-critical system while ensuring scalability, availability, resilience, data consistency, responsiveness, security, and disaster recovery.
 
 The exercise is not intended to reproduce the fictional physics of the starship, but rather to design the software systems required to operate it, assuming that the underlying physical systems exist and provide communication, control, and telemetry interfaces.
+
+## Architecture Deliverables
+
+The exercise will produce the following architectural artifacts:
+
+- **High-Level Architecture** — A system-wide architectural blueprint, including major components, boundaries, dependencies, and interactions.
+- **Subsystem Architecture** — Identification and decomposition of the starship's operational domains, responsibilities, and service boundaries.
+- **Infrastructure Architecture** — AWS service selection, compute, networking, storage, deployment topology, and infrastructure isolation.
+- **Communication Architecture** — Synchronous and asynchronous communication patterns, event streaming, messaging, and inter-service contracts.
+- **Data Architecture** — Telemetry ingestion, stream processing, data ownership, persistence, retention, and historical analysis.
+- **Command and Control Architecture** — Autonomous decision-making, command execution, prioritization, safety mechanisms, and manual overrides.
+- **Resilience and Safety Architecture** — Redundancy, fault isolation, failover, graceful degradation, emergency operation, and disaster recovery.
+- **Security Architecture** — Identity management, authorization, trust boundaries, network segmentation, and auditing.
+- **Observability Architecture** — Metrics, logging, distributed tracing, anomaly detection, and system-wide operational visibility.
+- **Capacity and Performance Model** — Explicit assumptions regarding sensor volumes, event throughput, storage requirements, computational resources, and latency constraints.
+- **Architecture Decision Records (ADRs)** — Documentation of significant architectural decisions, alternatives, assumptions, and trade-offs.
+- **Architecture Diagrams** — System context, component, deployment, data flow, and sequence diagrams illustrating normal and emergency operational scenarios.
+
+All architectural decisions must be grounded in existing technologies and realistic engineering constraints. Where today's technologies cannot satisfy a requirement, the limitation must be explicitly documented rather than resolved through fictional capabilities.
 
 Ultimately, the Enterprise will serve as an engineering thought experiment for exploring the capabilities and boundaries of modern software architecture in a highly distributed, autonomous, and mission-critical environment.
